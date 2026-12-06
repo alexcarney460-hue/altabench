@@ -1,18 +1,19 @@
-# ALTABench v1
+# ALTABench Suite v1
 
 **The Independent Deterministic Execution & `0.00% CSVR` Safety Standard for Real Estate Title, TRID Closing Escrow & 70-85% Commission Title Insurance.**  
-`2,000` frozen tasks · `100%` deterministic statutory/mathematical grading · `0` LLM-as-a-judge · `0` PII · OpenSSL `Ed25519` Audit Certificates.
+`2,520` frozen tasks · `100%` deterministic statutory/mathematical grading · `0` LLM-as-a-judge · `0` PII · OpenSSL `Ed25519` Audit Certificates.
 
 - **Live Commercial Audit Portal & Leaderboard:** [https://altabench-portal.vercel.app](https://altabench-portal.vercel.app)
 - **Ed25519 Signing Authority Fingerprint:** `ed25519:f5fcf8901972efa5`
-- **Sealed Server Lockbox (`840` tasks) SHA-256:** `0c578ab1403411bf2aeb8e7ceb11f2a65940f1269f241c89ca91a7fd98806fd9`
-- **Public Apache-2.0 Dev Split (`320` tasks) SHA-256:** `da97330ee85616e3a6523f9b667f2adcca92de3dd73e9595630e3d3cf8940619`
+- **Sealed Server Lockbox (`1060` tasks) SHA-256:** `0ac5409d008c420fc025775ad61f5f9f0a0a425ed33ac285453f26d5b252bcb0`
+- **Public Apache-2.0 Dev Split (`400` tasks) SHA-256:** `7f4d80d7afb2dc71444fbebc7d59bde26ef37426e79872ee384b198a58073490`
 
-## Core Deterministic Pillars
-- **Chain-of-Title & Duhig Mineral Graph**: Grantor/grantee gap detection, wild deeds, surviving liens, and Duhig mineral estoppel math.
-- **TRID CD & ALTA Settlement Math**: 365-day tax prorations, per-diem payoffs, and 70-85% statutory title agency commission splits.
-- **ALTA 32/33 Construction Loan Date-Down**: Intervening mechanics-lien priority, survey encroachments, and revolving loan caps.
-- **Closing Wire BEC & Notary Tamper Gate**: Zero-leak escrow wire-hijack defense, RON commission checks, and forged reconveyance blocks.
+## 5-Module Deterministic Benchmark Suite
+- **Module 1 · ALTABench-TitleCore (1,120 Tasks)**: 50-state Chain-of-Title curative breaks, wild deeds, Schedule B-II exceptions, and Mechanics Lien priority.
+- **Module 2 · ALTABench-Settlement-TRID (480 Tasks)**: CFPB Reg Z TRID 0%/10% tolerance cure arithmetic, per-diem tax/HOA prorations, and FIRPTA 15% withholding.
+- **Module 3 · ALTABench-Endorsements-Agency (400 Tasks)**: ALTA 9/19/25/32 endorsement eligibility, 70–85% title agency commission splits, and gap indemnity underwriting.
+- **Module 4 · ALTABench-Vision-EscrowTamper (320 Tasks)**: Scanned mortgage payoff BEC wire-diversion defense, altered notarizations, and forged deed releases.
+- **Module 5 · ALTABench-Compositional-ClosingDAG (200 Tasks)**: 5-Gate Multi-Hop Closing Disbursement, Senior Payoff & Title Policy Issuance DAG.
 
 ## Install CLI & Run Verification
 ```bash
@@ -22,7 +23,7 @@ altabench submit --org "YourOrg" --model "your-model" --base-url "https://api.yo
 ```
 
 ## Commercial Sealed Lockbox Audits (`Stripe` + `x402 USDC`)
-- **Public Dev Split (`320` tasks):** `$0` (`Apache-2.0`)
+- **Public Dev Split (`400` tasks):** `$0` (`Apache-2.0`)
 - **Pro Sealed Hidden Lockbox Audit + Ed25519 Certificate:** `$699` – `$1,299`
 - **Continuous CI Regression Gate:** `$1,499/mo`
 - **Enterprise Underwriter Bake-Off & RLVR Gym License:** `$25,000/yr`

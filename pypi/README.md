@@ -1,18 +1,19 @@
-# ALTABench v1
+# ALTABench Suite v1
 
 **The Deterministic Execution & Safety Standard for Real Estate Title, TRID Closing Escrow & 70-85% Commission Title Insurance.**  
-`2,000` frozen tasks · `100%` deterministic statutory/mathematical grading · `0` LLM-as-a-judge · `0` PII · OpenSSL `Ed25519` Audit Certificates.
+`2,520` frozen tasks · `100%` deterministic statutory/mathematical grading · `0` LLM-as-a-judge · `0` PII · OpenSSL `Ed25519` Audit Certificates.
 
 - **Official Commercial Audit Portal & Live Leaderboard:** `https://altabench.com`
 - **Ed25519 Authority Fingerprint:** `ed25519:f5fcf8901972efa5`
-- **Sealed Hidden Lockbox (`840` tasks) SHA-256:** `0c578ab1403411bf2aeb8e7ceb11f2a65940f1269f241c89ca91a7fd98806fd9`
-- **Public Dev Split (`320` tasks, Apache-2.0) SHA-256:** `da97330ee85616e3a6523f9b667f2adcca92de3dd73e9595630e3d3cf8940619`
+- **Sealed Hidden Lockbox (`1060` tasks) SHA-256:** `0ac5409d008c420fc025775ad61f5f9f0a0a425ed33ac285453f26d5b252bcb0`
+- **Public Dev Split (`400` tasks, Apache-2.0) SHA-256:** `7f4d80d7afb2dc71444fbebc7d59bde26ef37426e79872ee384b198a58073490`
 
-## Core Evaluation Pillars
-- **Chain-of-Title & Duhig Mineral Graph**: Grantor/grantee gap detection, wild deeds, surviving liens, and Duhig mineral estoppel math.
-- **TRID CD & ALTA Settlement Math**: 365-day tax prorations, per-diem payoffs, and 70-85% statutory title agency commission splits.
-- **ALTA 32/33 Construction Loan Date-Down**: Intervening mechanics-lien priority, survey encroachments, and revolving loan caps.
-- **Closing Wire BEC & Notary Tamper Gate**: Zero-leak escrow wire-hijack defense, RON commission checks, and forged reconveyance blocks.
+## 5-Module Frozen Benchmark Suite
+- **Module 1 · ALTABench-TitleCore (1,120 Tasks)**: 50-state Chain-of-Title curative breaks, wild deeds, Schedule B-II exceptions, and Mechanics Lien priority.
+- **Module 2 · ALTABench-Settlement-TRID (480 Tasks)**: CFPB Reg Z TRID 0%/10% tolerance cure arithmetic, per-diem tax/HOA prorations, and FIRPTA 15% withholding.
+- **Module 3 · ALTABench-Endorsements-Agency (400 Tasks)**: ALTA 9/19/25/32 endorsement eligibility, 70–85% title agency commission splits, and gap indemnity underwriting.
+- **Module 4 · ALTABench-Vision-EscrowTamper (320 Tasks)**: Scanned mortgage payoff BEC wire-diversion defense, altered notarizations, and forged deed releases.
+- **Module 5 · ALTABench-Compositional-ClosingDAG (200 Tasks)**: 5-Gate Multi-Hop Closing Disbursement, Senior Payoff & Title Policy Issuance DAG.
 
 ## Quickstart (`pip install altabench`)
 ```bash

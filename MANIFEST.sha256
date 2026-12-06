@@ -1,4 +1,4 @@
-# ALTABench v1 — Cryptographic Lockbox Priority-of-Invention Manifest (2026-12-06)
-da97330ee85616e3a6523f9b667f2adcca92de3dd73e9595630e3d3cf8940619  public_dev_v1/altabench_dev_v1.jsonl  (320 Apache-2.0 dev tasks)
-0c578ab1403411bf2aeb8e7ceb11f2a65940f1269f241c89ca91a7fd98806fd9  SEALED_SERVER_LOCKBOX/altabench_hidden_v1.jsonl  (840 sealed tasks — never published)
+# ALTABench Suite v1 — Cryptographic Lockbox Priority-of-Invention Manifest (2026-12-06)
+7f4d80d7afb2dc71444fbebc7d59bde26ef37426e79872ee384b198a58073490  public_dev_v1/altabench_dev_v1.jsonl  (400 Apache-2.0 dev tasks)
+0ac5409d008c420fc025775ad61f5f9f0a0a425ed33ac285453f26d5b252bcb0  SEALED_SERVER_LOCKBOX/altabench_hidden_v1.jsonl  (1060 sealed tasks — never published)
 # Ed25519 Signing Authority Public Key Fingerprint: ed25519:f5fcf8901972efa5

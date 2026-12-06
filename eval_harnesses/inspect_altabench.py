@@ -1,5 +1,5 @@
-"""UK AISI Inspect Evals task definition for ALTABench v1 (Public Dev Split)."""
-# Official Sealed 840-Task Certification: https://altabench.com
+"""UK AISI Inspect Evals task definition for ALTABench Suite v1 (Public Dev Split)."""
+# Official Sealed 1060-Task Certification: https://altabench.com
 from pathlib import Path
 import json
 

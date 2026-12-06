@@ -5,7 +5,7 @@ PORTAL_URL = 'https://altabench.com'
 BLOCKED = ('anthropic', 'claude', 'fable', 'sonnet', 'haiku', 'opus')
 
 def main() -> int:
-    ap = argparse.ArgumentParser(prog='altabench', description='ALTABench v1 CLI')
+    ap = argparse.ArgumentParser(prog='altabench', description='ALTABench Suite v1 CLI')
     sub = ap.add_subparsers(dest='cmd', required=True)
     ps = sub.add_parser('submit', help='Order sealed server-side hidden lockbox audit (Stripe or x402 USDC)')
     ps.add_argument('--org', required=True)
