@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "altabench"
+version = "1.0.0"
+description = "Official CLI & Ed25519 Verifier for ALTABench v1 (Real Estate Title, TRID Closing Escrow & 70-85% Commission Title Insurance)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+[project.scripts]
+altabench = "altabench.cli:main"

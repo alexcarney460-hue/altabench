@@ -1,0 +1,21 @@
+{
+  "title": "ALTABench v1: A Deterministic Execution and Safety Benchmark for Real Estate Title, TRID Closing Escrow & 70-85% Commission Title Insurance",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-06",
+  "creators": [
+    {
+      "name": "ALTABench Certification Authority"
+    }
+  ],
+  "description": "2000-task deterministic execution and 0.00% CSVR safety benchmark for Real Estate Title, TRID Closing Escrow & 70-85% Commission Title Insurance. Sealed lockbox SHA-256: 0c578ab1403411bf2aeb8e7ceb11f2a65940f1269f241c89ca91a7fd98806fd9.",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "keywords": [
+    "benchmark",
+    "real-estate",
+    "title-insurance",
+    "escrow",
+    "alta",
+    "fintech"
+  ]
+}

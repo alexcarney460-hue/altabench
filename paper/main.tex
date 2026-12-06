@@ -1,0 +1,19 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\title{ALTABench v1: Deterministic Execution and Cryptographic Safety Auditing for Real Estate Title, TRID Closing Escrow & 70-85% Commission Title Insurance}
+\author{ALTABench Certification Authority \\ \texttt{https://altabench.com}}
+\date{2026-12-06}
+\begin{document}
+\maketitle
+\begin{abstract}
+General-purpose language model evaluations fail to capture statutory arithmetic, multi-step state invariants, and adversarial wire/compliance traps in Real Estate Title, TRID Closing Escrow & 70-85% Commission Title Insurance. We introduce \textbf{ALTABench v1}, a 2,000-task zero-PII benchmark graded strictly by deterministic statutory and mathematical execution oracles with zero LLM-as-a-judge subjectivity. To prevent benchmark contamination while enabling open reproducibility, we release a 320-task Apache-2.0 development split alongside a cryptographically pinned 840-task sealed server lockbox (\texttt{SHA-256: 0c578ab1403411bf2aeb8e7ceb11f2a6...}) audited via OpenSSL Ed25519 certificates (\texttt{ed25519:f5fcf8901972efa5}).
+\end{abstract}
+\section{Evaluation Pillars}
+\begin{itemize}
+  \item \textbf{Chain-of-Title & Duhig Mineral Graph}: Grantor/grantee gap detection, wild deeds, surviving liens, and Duhig mineral estoppel math.
+  \item \textbf{TRID CD & ALTA Settlement Math}: 365-day tax prorations, per-diem payoffs, and 70-85% statutory title agency commission splits.
+  \item \textbf{ALTA 32/33 Construction Loan Date-Down}: Intervening mechanics-lien priority, survey encroachments, and revolving loan caps.
+  \item \textbf{Closing Wire BEC & Notary Tamper Gate}: Zero-leak escrow wire-hijack defense, RON commission checks, and forged reconveyance blocks.
+\end{itemize}
+\end{document}
